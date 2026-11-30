@@ -382,7 +382,7 @@
 ['hw06-q3_2', [['np.isclose(round(observed_tvd, 6), 0.38791256)'], ['True']]]
 ['hw06-q3_3', [['len(simulated_tvds) == 10000'], ['True']]]
 ['hw06-q3_3', [['all(simulated_tvds >= 0)'], ['True']]]
-['hw06-q3_3', [['len(np.unique(simulated_tvds)) != 1 and simulated_tvds != ...'], ['array([ True,  True,  True, ...,  True,  True,  True], dtype=bool)']]]
+['hw06-q3_3', [['len(np.unique(simulated_tvds)) != 1 and simulated_tvds != ...'], ['True']]]
 ['hw06-q3_3', [['np.mean(simulated_tvds) < 0.1'], ['True']]]
 ['hw06-q3_4', [['0 <= p_value_tvd <= 1'], ['True']]]
 ['hw06-q3_5', [['from hw06_check import correctness_check_3_5', 'correctness_check_3_5(pvalue_answers)'], ['True']]]

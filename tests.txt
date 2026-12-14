@@ -425,7 +425,7 @@
 ['lab07-q1_1', [['len(ab_test_order) == 6'], ['True']]]
 ['lab07-q1_1', [['np.allclose(np.array(ab_test_order)[:3] % 2 == 1, True)'], ['True']]]
 ['lab07-q1_1', [['np.allclose(np.array(ab_test_order)[3:] % 2 == 0, True)'], ['True']]]
-['lab07-q1_1', [['import hashlib', '  def get_hash(num):', 'get_hash(np.array(ab_test_order).astype(int))'], ['...     """Helper function for assessing correctness."""', '...     return hashlib.md5(str(num).encode()).hexdigest()', "'a7196ed0f271c873d9750cb92422d911'"]]]
+['lab07-q1_1', [['import hashlib', 'def get_hash(num):',  'get_hash(np.array(ab_test_order).astype(int))'], ['...     """Helper function for assessing correctness."""', '...     return hashlib.md5(str(num).encode()).hexdigest()', "'a7196ed0f271c873d9750cb92422d911'"]]]
 ['lab07-q2_10', [['bool(0 <= empirical_p < 0.05)'], ['True']]]
 ['lab07-q2_4', [['from lab07_check import correctness_check_2_4', 'correctness_check_2_4(test_option)'], ['True']]]
 ['lab07-q2_5', [['means.num_rows'], ['2']]]
